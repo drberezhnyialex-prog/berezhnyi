@@ -1,0 +1,1287 @@
+<!DOCTYPE html>
+<html lang="uk" class="scroll-smooth">
+<head>
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Медичний психолог Олександр Бережний | Онлайн-консультації</title>
+    <link rel="canonical" href="https://berezhnyi.com.ua/">
+    <link rel="icon" href="https://berezhnyi.com.ua/img/logo.png" type="image/png" sizes="512x512">
+    <meta name="description" content="Олександр Бережний — медичний психолог м. Миргород. Онлайн-консультації та психологічна підтримка. Вища медична освіта, інтегративний підхід, біопсихосоціальна модель.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Медичний психолог Олександр Бережний">
+    <meta property="og:title" content="Медичний психолог Олександр Бережний | Онлайн-консультації">
+    <meta property="og:description" content="Олександр Бережний — медичний психолог м. Миргород. Онлайн-консультації та психологічна підтримка.">
+    <meta property="og:url" content="https://berezhnyi.com.ua/">
+    <meta property="og:image" content="https://berezhnyi.com.ua/img/logo.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Медичний психолог Олександр Бережний">
+    <meta name="twitter:description" content="Онлайн-консультації та психологічна підтримка від медичного психолога Олександра Бережного.">
+    <meta name="twitter:image" content="https://berezhnyi.com.ua/img/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://berezhnyi.com.ua/#website",
+                    "url": "https://berezhnyi.com.ua/",
+                    "name": "Медичний психолог Олександр Бережний",
+                    "alternateName": "Олександр Бережний",
+                    "publisher": {
+                        "@id": "https://berezhnyi.com.ua/#organization"
+                    }
+                },
+                {
+                    "@type": "Organization",
+                    "@id": "https://berezhnyi.com.ua/#organization",
+                    "name": "Медичний психолог Олександр Бережний",
+                    "url": "https://berezhnyi.com.ua/",
+                    "logo": {
+                        "@type": "ImageObject",
+                        "url": "https://berezhnyi.com.ua/img/logo.png"
+                    }
+                }
+            ]
+        }
+    </script>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome для іконок -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            blue: '#1142a5',
+                            blueHover: '#073590',
+                            dark: '#000000',
+                            muted: '#292929',
+                            softBg: '#F4F8FF',
+                            cardBorder: '#E8EEF6'
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 20px 50px rgba(13, 89, 242, 0.08)',
+                        'card': '0 10px 32px rgba(30, 37, 56, 0.04)',
+                        'blue-glow': '0 16px 36px rgba(13, 89, 242, 0.26)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #1E2538;
+            background-color: #FFFFFF;
+            overflow-x: hidden;
+        }
+
+        /* Глобально збільшуємо дрібний текст для кращої читабельності. */
+        .text-xs {
+            font-size: 0.8125rem !important;
+        }
+        .text-sm {
+            font-size: 0.9375rem !important;
+        }
+        .text-base {
+            font-size: 1.0625rem !important;
+        }
+
+        /* Узгоджена типографіка й вирівнювання футера */
+        footer .footer-copy {
+            font-size: 0.9375rem;
+            line-height: 1.7;
+        }
+        footer .footer-heading {
+            font-size: 0.875rem;
+            line-height: 1.4;
+        }
+        footer .footer-small {
+            font-size: 0.8125rem;
+            line-height: 1.6;
+        }
+        footer .footer-disclaimer {
+            font-size: 0.875rem;
+            line-height: 1.7;
+        }
+
+        /* Декоративні фонові геометричні форми у стилі першого макета */
+        .bg-soft-diamond {
+            background: linear-gradient(135deg, #EEF5FF 0%, #F7FAFF 100%);
+            border-radius: 64px;
+            transform: rotate(45deg);
+            pointer-events: none;
+        }
+
+        /* Стилі для портретної композиції з геометричними акцентами */
+        .portrait-frame {
+            border-radius: 36px;
+            box-shadow: 0 24px 60px rgba(13, 89, 242, 0.14);
+        }
+
+        .diamond-accent {
+            transform: rotate(45deg);
+            border-radius: 22px;
+        }
+
+        /* Плавна анімація акордеона FAQ */
+        .faq-answer {
+            display: grid;
+            grid-template-rows: 0fr;
+            transition: grid-template-rows 0.32s ease-out;
+        }
+        .faq-item.active .faq-answer {
+            grid-template-rows: 1fr;
+        }
+        .faq-answer-inner {
+            overflow: hidden;
+        }
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+            background-color: #0D59F2;
+            color: #FFFFFF;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(16px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .animate-fade-up {
+            animation: fadeUp 0.6s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-blue selection:text-white">
+
+    <!-- ==================== 1. ШАПКА (HEADER) — ФІКСОВАНА ==================== -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-100 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+            <!-- Логотип та ім'я зліва -->
+            <a href="#" class="flex items-center gap-3 group shrink-0">
+                <div class="w-10 h-10 rounded-xl flex items-center justify-center text-white shadow-blue-glow group-hover:scale-105 transition-transform">
+                    <i><img src="https://berezhnyi.com.ua/img/logo.png" alt="Олександр Бережний"></i>
+                </div>
+                <div class="leading-tight">
+                    <span class="block font-display font-extrabold text-base sm:text-lg text-brand-dark group-hover:text-brand-blue transition-colors">
+                        Олександр Бережний
+                    </span>
+                    <span class="block text-xs font-medium text-brand-muted">
+                        Медичний психолог
+                    </span>
+                </div>
+            </a>
+
+            <!-- Меню-якір для ПК -->
+            <nav class="hidden lg:flex items-center gap-7 text-[15px] font-medium text-brand-muted">
+                <a href="#about" class="hover:text-brand-blue transition-colors">Про мене</a>
+                <a href="#education" class="hover:text-brand-blue transition-colors">Освіта</a>
+                <a href="#requests" class="hover:text-brand-blue transition-colors">Запити</a>
+                <a href="#service" class="hover:text-brand-blue transition-colors">Послуга</a>
+                <a href="#faq" class="hover:text-brand-blue transition-colors">Поширені питання</a>
+                <a href="#contacts" class="hover:text-brand-blue transition-colors">Контакти</a>
+            </nav>
+
+            <!-- Кнопка «Записатися» для ПК та мобільне бургер-меню -->
+            <div class="flex items-center gap-2.5">
+                <a href="#contacts" class="hidden lg:inline-flex items-center justify-center bg-brand-blue hover:bg-brand-blueHover text-white font-semibold text-sm px-6 py-3 rounded-full shadow-blue-glow transition-all active:scale-95">
+                    Записатися
+                </a>
+                <button id="mobileMenuBtn" type="button" aria-label="Відкрити меню" aria-controls="mobileMenu" aria-expanded="false" class="lg:hidden w-10 h-10 rounded-full bg-slate-100 text-brand-dark flex items-center justify-center hover:bg-slate-200 transition-colors">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Мобільне випадаюче меню -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-b border-slate-100 px-6 py-5 space-y-2.5 shadow-xl">
+            <a href="#about" onclick="closeMobileMenu()" class="block py-2 text-brand-dark font-medium hover:text-brand-blue">Про мене</a>
+            <a href="#education" onclick="closeMobileMenu()" class="block py-2 text-brand-dark font-medium hover:text-brand-blue">Освіта</a>
+            <a href="#requests" onclick="closeMobileMenu()" class="block py-2 text-brand-dark font-medium hover:text-brand-blue">Запити</a>
+            <a href="#service" onclick="closeMobileMenu()" class="block py-2 text-brand-dark font-medium hover:text-brand-blue">Послуга</a>
+            <a href="#faq" onclick="closeMobileMenu()" class="block py-2 text-brand-dark font-medium hover:text-brand-blue">Поширені питання</a>
+            <a href="#contacts" onclick="closeMobileMenu()" class="block py-2 text-brand-blue font-semibold">Контакти</a>
+            <a href="#contacts" onclick="closeMobileMenu()" class="mt-3 flex items-center justify-center w-full bg-brand-blue hover:bg-brand-blueHover text-white font-semibold text-sm px-6 py-3 rounded-full shadow-blue-glow transition-all active:scale-95">
+                Записатися на консультацію
+            </a>
+        </div>
+    </header>
+
+    <main>
+    <!-- ==================== 2. HERO-БЛОК (ПЕРШИЙ ЕКРАН) ==================== -->
+    <section class="relative pt-10 pb-14 lg:pt-16 lg:pb-20 overflow-hidden">
+        <!-- М'який фоновий ромб справа -->
+        <div class="bg-soft-diamond w-[480px] h-[480px] lg:w-[700px] lg:h-[700px] absolute -top-24 -right-44 z-0 opacity-90"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                
+                <!-- Ліва колонка: Мікро-довіра, H1, Підзаголовок, Кнопки -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left flex flex-col items-center lg:items-start animate-fade-up">
+                    <!-- Мікро-довіра -->
+                    <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-blue-50 border border-blue-100 text-brand-blue text-sm sm:text-sm font-semibold">
+                        Зроби перший крок до свого ментального здоров’я
+                    </div>
+
+                    <!-- Заголовок H1 -->
+                    <h1 class="font-display font-bold text-3xl sm:text-5xl lg:text-[52px] leading-[1.15] text-brand-dark tracking-tight">
+                        Медичний психолог <br class="hidden sm:inline">
+                        <span class="text-brand-blue">Олександр Бережний</span>
+                    </h1>
+
+                    <!-- Підзаголовок -->
+                    <p class="text-brand-muted text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        Допомагаю знайти спокій та внутрішню рівновагу, впоратися з тривожними та депресивними станами, психоемоційним виснаженням, внутрішніми конфліктами та життєвими кризами.
+                    </p>
+
+                    <div class="p-4 sm:p-5 rounded-2xl bg-white/80 border border-slate-200/80 shadow-sm text-left text-sm sm:text-base text-brand-muted leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                            <p>• Вища медична освіта в НМУ імені О.О. Богомольця.</p> 
+                            <p>• Інтегративний підхід у психологічній практиці. </p>
+                            <p>• Біопсихосоціальна модель консультування.</p>
+                        </div>
+
+                    <!-- Кнопки дії -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2 w-full">
+                        <a href="#contacts" class="w-full sm:w-auto text-center bg-brand-blue hover:bg-brand-blueHover text-white font-semibold text-sm sm:text-base px-8 py-4 rounded-full shadow-blue-glow transition-all active:scale-95">
+                            Записатися на консультацію
+                        </a>
+                        <a href="#about" class="w-full sm:w-auto text-center bg-white hover:bg-slate-50 text-brand-dark font-semibold text-sm sm:text-base px-8 py-4 rounded-full border border-slate-200 hover:border-brand-blue/40 transition-all">
+                            Про мене
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Права колонка: Фото психолога в стильній геометричній рамці -->
+                <div class="lg:col-span-5 relative flex items-center justify-center">
+                    <div class="relative w-full max-w-[380px] sm:max-w-[420px]">
+                        <!-- Декоративний синій ромб позаду -->
+                        <div class="diamond-accent w-40 h-40 bg-brand-blue/10 absolute -top-5 -right-5 z-0"></div>
+                        <div class="diamond-accent w-28 h-28 bg-brand-blue absolute -bottom-4 -left-4 z-0 opacity-90"></div>
+
+                        <!-- Основне фото психолога -->
+                        <div class="portrait-frame relative z-10 overflow-hidden bg-slate-100 border-4 border-white aspect-[4/4.6]">
+                            <img src="img\Photo 1.png" 
+                                 onerror="this.src='https://placehold.co/600x700/EBF3FF/0D59F2?text=Олександр+Бережний'" 
+                                 alt="Медичний психолог Олександр Бережний" 
+                                 class="w-full h-full object-cover object-center">
+                        </div>
+
+                        <!-- Плашка-бейдж на фото -->
+                        <div class="relative sm:absolute sm:-bottom-5 sm:right-4 z-20 mt-4 sm:mt-0 bg-white rounded-2xl px-5 py-3.5 shadow-soft border border-slate-100 flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-video"></i>
+                            </div>
+                            <div>
+                                <p class="font-display font-bold text-xs sm:text-sm text-brand-dark">Онлайн-консультації</p>
+                                <p class="text-[12px] text-brand-muted">Google Meet / WhatsApp / Telegram</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. СМУГА ДОВІРИ (TRUST BAR) ==================== -->
+    <section class="py-6 lg:py-10 relative z-20 bg-brand-softBg/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                
+                <!-- Плашка 1 -->
+                <div class="bg-white rounded-2xl p-6 shadow-card border border-slate-100 flex items-start gap-4 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center text-lg shrink-0">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-display font-bold text-base text-brand-dark">10+ років досвіду</h2>
+                        <p class="text-xs text-brand-muted mt-1 leading-relaxed">Робота медичним психологом</p>
+                    </div>
+                </div>
+
+                <!-- Плашка 2 -->
+                <div class="bg-white rounded-2xl p-6 shadow-card border border-slate-100 flex items-start gap-4 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center text-lg shrink-0">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-display font-bold text-base text-brand-dark">Онлайн-формат</h2>
+                        <p class="text-xs text-brand-muted mt-1 leading-relaxed">Зручно з будь-якого місця</p>
+                    </div>
+                </div>
+
+                <!-- Плашка 3 -->
+                <div class="bg-white rounded-2xl p-6 shadow-card border border-slate-100 flex items-start gap-4 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center text-lg shrink-0">
+                        <i class="fa-solid fa-user-shield"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-display font-bold text-base text-brand-dark">Конфіденційність</h2>
+                        <p class="text-xs text-brand-muted mt-1 leading-relaxed">Безпека та приватність гарантовані</p>
+                    </div>
+                </div>
+
+                <!-- Плашка 4 -->
+                <div class="bg-white rounded-2xl p-6 shadow-card border border-slate-100 flex items-start gap-4 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center text-lg shrink-0">
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-display font-bold text-base text-brand-dark">Індивідуальний підхід</h2>
+                        <p class="text-xs text-brand-muted mt-1 leading-relaxed">Під ваш конкретний запит</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. З ЧИМ МОЖНА ДО МЕНЕ ЗВЕРНУТИСЯ? (#requests) ==================== -->
+    <section id="requests" class="relative py-20 lg:py-28 overflow-hidden">
+        <!-- М'який фоновий ромб зліва -->
+        <div class="bg-soft-diamond w-[520px] h-[520px] lg:w-[720px] lg:h-[720px] absolute top-24 -left-64 z-0 opacity-85"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- Заголовок секції -->
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-brand-blue font-semibold text-sm tracking-wide block mb-1.5">Запити</span>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl text-brand-dark mb-4">
+                    З чим можна до мене звернутися?
+                </h2>
+                <p class="text-brand-muted text-sm sm:text-base">
+                    Не обов'язково мати чітке формулювання проблеми. Достатньо того, що зараз вам непросто.
+                </p>
+            </div>
+
+            <!-- Сітка 3x2 із 6 карток -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+                
+                <!-- Картка 1 -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 shadow-card border border-slate-100 hover:shadow-soft transition-all flex flex-col">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-50 text-brand-blue flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-cloud-rain"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-brand-dark mb-3">
+                        Тривожні та депресивні стани
+                    </h3>
+                    <p class="text-sm text-brand-muted leading-relaxed">
+                        Постійне занепокоєння, відчуття напруження та неможливість «вимкнути голову», апатія та хронічна втома.
+                    </p>
+                </div>
+
+                <!-- Картка 2 -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 shadow-card border border-slate-100 hover:shadow-soft transition-all flex flex-col">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-50 text-brand-blue flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-brand-dark mb-3">
+                        Психосоматичні розлади
+                    </h3>
+                    <p class="text-sm text-brand-muted leading-relaxed">
+                        Ситуації, коли психологічний стан може впливати на самопочуття, сприйняття симптомів або адаптацію до соматичного захворювання.
+                    </p>
+                </div>
+
+                <!-- Картка 3 -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 shadow-card border border-slate-100 hover:shadow-soft transition-all flex flex-col">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-50 text-brand-blue flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-battery-quarter"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-brand-dark mb-3">
+                        Психоемоційне виснаження
+                    </h3>
+                    <p class="text-sm text-brand-muted leading-relaxed">
+                        Відчуття, що сил стає дедалі менше, складно відновитися, а звичні справи вимагають значно більше ресурсу.
+                    </p>
+                </div>
+
+                <!-- Картка 4 -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 shadow-card border border-slate-100 hover:shadow-soft transition-all flex flex-col">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-50 text-brand-blue flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-arrows-split-up-and-left"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-brand-dark mb-3">
+                        Внутрішні конфлікти
+                    </h3>
+                    <p class="text-sm text-brand-muted leading-relaxed">
+                        Суперечливі бажання, складність із рішеннями, відчуття «я хочу одного, але роблю інше».
+                    </p>
+                </div>
+
+                <!-- Картка 5 -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 shadow-card border border-slate-100 hover:shadow-soft transition-all flex flex-col">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-50 text-brand-blue flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-compass"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-brand-dark mb-3">
+                        Життєві та вікові кризи
+                    </h3>
+                    <p class="text-sm text-brand-muted leading-relaxed">
+                        Періоди змін, переоцінки власного життя, стосунків, професійного шляху та майбутнього.
+                    </p>
+                </div>
+
+                <!-- Картка 6 -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 shadow-card border border-slate-100 hover:shadow-soft transition-all flex flex-col">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-50 text-brand-blue flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-people-arrows"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-brand-dark mb-3">
+                        Труднощі у стосунках
+                    </h3>
+                    <p class="text-sm text-brand-muted leading-relaxed">
+                        Проблеми з особистими межами, повторювані конфлікти, залежність від оцінки інших або труднощі з розумінням власних потреб.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Виділений підсумок під сіткою -->
+            <div class="mt-12 max-w-3xl mx-auto bg-brand-softBg border border-blue-100 rounded-3xl p-6 sm:p-8 text-center shadow-sm">
+                <p class="font-display font-semibold text-base sm:text-lg text-brand-dark leading-relaxed">
+                    «Головне — розібратися, що насправді стоїть за вашим станом, і знайти кроки, які допоможуть прийти до спокою та внутрішньої рівноваги.»
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. ПРО МЕНЕ (#about) ==================== -->
+    <section id="about" class="relative py-20 lg:py-28 bg-white overflow-hidden">
+        <!-- М'який фоновий ромб справа -->
+        <div class="bg-soft-diamond w-[460px] h-[460px] lg:w-[640px] lg:h-[640px] absolute bottom-10 -right-56 z-0 opacity-80"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+                
+                <!-- Ліва колонка: Портрет психолога -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-[400px]">
+                        <div class="diamond-accent w-32 h-32 bg-blue-100 absolute -top-5 -left-5 z-0"></div>
+                        <div class="diamond-accent w-24 h-24 bg-brand-blue/15 absolute -bottom-5 -right-5 z-0"></div>
+                        
+                        <div class="portrait-frame relative z-10 overflow-hidden border-4 border-white bg-slate-100 aspect-[4/4.8]">
+                            <img src="img\Photo 2.png" 
+                                 onerror="this.src='https://placehold.co/600x720/EBF3FF/0D59F2?text=Олександр+Бережний'" 
+                                 alt="Олександр Бережний — лікар-психолог" 
+                                 class="w-full h-full object-cover object-bottom">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Права колонка: Текст про фахівця -->
+                <div class="lg:col-span-7 space-y-5">
+                    <div>
+                        <span class="text-brand-blue font-semibold text-sm tracking-wide block mb-1.5">Про мене</span>
+                        <h2 class="text-2xl font-semibold text-brand-dark">
+                            Олександр Бережний — Медичний психолог (Лікар-психолог) м. Миргород
+                        </h2>
+                    </div>
+
+                    <div class="space-y-4 text-brand-muted text-base leading-relaxed">
+                        <p>
+                            Вітаю! Я — Олександр, Медичний психолог в м. Миргород. Більше 10 років працюю у сфері ментального здоров’я на посаді лікаря-психолога.
+                        </p>
+                        <p>
+                            За роки практичної діяльності я почув безліч історій. Усі вони унікальні, але в них є дещо спільне: кожна людина прагне одного — <strong class="text-brand-dark font-semibold">СПОКОЮ ТА ВНУТРІШНЬОЇ РІВНОВАГИ</strong>.
+                        </p>
+                        <p>
+                            Саме тому у своїй роботі я використовую <strong class="text-brand-dark font-semibold">ІНТЕГРАТИВНИЙ</strong> підхід, який поєднує в собі методи та техніки різних напрямів психотерапії. Це дозволяє мені підбирати індивідуальні психологічні інструменти під ваш конкретний запит, а не підганяти вас під рамки одного методу.
+                        </p>
+                        <p>
+                            Моя головна мета — ваше здоров’я. Я сприймаю людину цілісно: тіло, психіка та соціальне життя рівноцінно впливають на самопочуття та якість життя.
+                        </p>
+                    </div>
+
+                    <!-- Виділена примітка (Callout) -->
+                    <div class="bg-blue-50/90 border-l-4 border-brand-blue rounded-r-2xl p-4 sm:p-5 text-sm text-brand-dark leading-relaxed">
+                        <strong class="text-brand-blue font-bold">Примітка:</strong> У приватній практиці я не надаю медичних послуг, однак медико-психологічна освіта дозволяє мені глибоко розуміти взаємозв’язок між тілом і психікою.
+                    </div>
+
+                    <div class="pt-2">
+                        <a href="#contacts" class="inline-flex items-center justify-center bg-brand-blue hover:bg-brand-blueHover text-white font-semibold text-sm sm:text-base px-8 py-4 rounded-full shadow-blue-glow transition-all active:scale-95">
+                            Мої контакти
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. ОСВІТА ТА КВАЛІФІКАЦІЯ (#education) ==================== -->
+    <section id="education" class="py-20 lg:py-28 bg-brand-softBg/60">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-brand-blue font-semibold text-sm tracking-wide block mb-1.5">Освіта</span>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl text-brand-dark mb-3">
+                    Освіта та кваліфікація
+                </h2>
+                <p class="text-brand-muted text-sm sm:text-base">
+                    Медико-психологічна база та постійний професійний розвиток
+                </p>
+            </div>
+
+            <!-- 4 структуровані картки-блоки -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-7">
+                
+                <!-- Етап 1 -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 shadow-card border border-slate-100 flex flex-col justify-between hover:shadow-soft transition-all">
+                    <div>
+                        <div class="flex items-center justify-between gap-3 mb-4">
+                            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 text-brand-blue font-bold text-xs">
+                                <i class="fa-regular fa-calendar"></i> 2008 – 2014 роки
+                            </span>
+                            <div class="w-10 h-10 rounded-xl bg-slate-50 text-brand-blue flex items-center justify-center">
+                                
+                            </div>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-brand-dark mb-2">
+                            Вища медична освіта
+                        </h3>
+                        <p class="text-sm text-brand-muted leading-relaxed">
+                            НМУ імені О.О. Богомольця, медико-психологічний факультет
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-slate-100">
+                        <button type="button" onclick="openDiplomaModal()" class="inline-flex items-center gap-2 text-brand-blue hover:text-brand-blueHover font-semibold text-sm group">
+                            <i class="fa-solid fa-file-certificate"></i>
+                            <span class="underline decoration-brand-blue/40 group-hover:decoration-brand-blue">Переглянути диплом</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Етап 2 -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 shadow-card border border-slate-100 flex flex-col justify-between hover:shadow-soft transition-all">
+                    <div>
+                        <div class="flex items-center justify-between gap-3 mb-4">
+                            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 text-brand-blue font-bold text-xs">
+                                <i class="fa-regular fa-calendar"></i> 2014 – 2015 роки
+                            </span>
+                            <div class="w-10 h-10 rounded-xl bg-slate-50 text-brand-blue flex items-center justify-center">
+                                
+                            </div>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-brand-dark mb-2">
+                            Інтернатура ХМАПО
+                        </h3>
+                        <p class="text-sm text-brand-muted leading-relaxed">
+                            Кафедра сексології та медичної психології
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-slate-100 text-xs text-brand-muted font-medium">
+                        Спеціалізація «Медична психологія»
+                    </div>
+                </div>
+
+                <!-- Етап 3 -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 shadow-card border border-slate-100 flex flex-col justify-between hover:shadow-soft transition-all">
+                    <div>
+                        <div class="flex items-center justify-between gap-3 mb-4">
+                            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 text-brand-blue font-bold text-xs">
+                                <i class="fa-regular fa-calendar"></i> 2026 рік
+                            </span>
+                            <div class="w-10 h-10 rounded-xl bg-slate-50 text-brand-blue flex items-center justify-center">
+                                
+                            </div>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-brand-dark mb-2">
+                            Спеціалізація «Психіатрія»
+                        </h3>
+                        <p class="text-sm text-brand-muted leading-relaxed">
+                            Отримав кваліфікацію лікаря-психіатра (в приватній практиці послуги психіатра не надаю)
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-slate-100 text-xs text-brand-muted font-medium">
+                        Поглиблена клінічна диференційна діагностика
+                    </div>
+                </div>
+
+                <!-- Етап 4 -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 shadow-card border border-slate-100 flex flex-col justify-between hover:shadow-soft transition-all">
+                    <div>
+                        <div class="flex items-center justify-between gap-3 mb-4">
+                            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 text-emerald-700 font-bold text-xs">
+                                <i class="fa-solid fa-rotate"></i> Постійно
+                            </span>
+                            <div class="w-10 h-10 rounded-xl bg-slate-50 text-brand-blue flex items-center justify-center">
+                                
+                            </div>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-brand-dark mb-2">
+                            Безперерний професійний розвиток (БПР)
+                        </h3>
+                        <p class="text-sm text-brand-muted leading-relaxed">
+                            Як лікар-психолог, постійно проходжу курси, тренінги та підтверджую свою кваліфікацію в Україні
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-slate-100 text-xs text-brand-muted font-medium">
+                        Сучасні протоколи психотерапії та консультування
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. ПОСЛУГИ ТА ЯК ЗАПИСАТИСЯ (#service) ==================== -->
+    <section id="service" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-brand-blue font-semibold text-sm tracking-wide block mb-1.5">Послуги</span>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl text-brand-dark mb-3">
+                    Послуги
+                </h2>
+                <p class="text-brand-muted text-sm sm:text-base">
+                    Прозорий та зрозумілий формат індивідуальної онлайн-роботи.
+                </p>
+            </div>
+
+            <!-- Головна картка послуги: Онлайн-психологічна консультація -->
+            <div class="bg-white rounded-3xl p-7 sm:p-10 lg:p-12 shadow-soft border border-slate-100 max-w-4xl mx-auto mb-20">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-7 mb-7 border-b border-slate-100">
+                    <div>
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-blue-50 text-brand-blue font-semibold text-xs mb-2">
+                            Індивідуальне консультування
+                        </span>
+                        <h3 class="font-display font-bold text-2xl sm:text-3xl text-brand-dark">
+                            Психологічна консультація онлайн
+                        </h3>
+                    </div>
+                    <div class="bg-brand-softBg px-6 py-4 rounded-2xl border border-blue-100 text-left md:text-right shrink-0">
+                        <span class="block text-xs text-brand-muted font-medium">Вартість сесії</span>
+                        <span class="font-display font-bold text-2xl sm:text-3xl text-brand-blue">1200 грн</span>
+                    </div>
+                </div>
+
+                <!-- 5 параметрів послуги -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <!-- Тривалість -->
+                    <div class="flex items-start gap-4">
+                        <div class="w-11 h-11 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center shrink-0 mt-0.5">
+                            <i class="fa-regular fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-display font-bold text-sm text-brand-dark">Тривалість</h4>
+                            <p class="text-sm text-brand-muted mt-1 leading-relaxed">
+                                45–50 хвилин
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Формат -->
+                    <div class="flex items-start gap-4">
+                        <div class="w-11 h-11 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center shrink-0 mt-0.5">
+                            <i class="fa-solid fa-video"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-display font-bold text-sm text-brand-dark">Формат</h4>
+                            <p class="text-sm text-brand-muted mt-1 leading-relaxed">
+                                Онлайн (Google Meet / WhatsApp-відео / або інший зручний для вас месенджер)
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Вартість -->
+                    <div class="flex items-start gap-4">
+                        <div class="w-11 h-11 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center shrink-0 mt-0.5">
+                            <i class="fa-solid fa-tag"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-display font-bold text-sm text-brand-dark">Вартість</h4>
+                            <p class="text-sm text-brand-muted mt-1 leading-relaxed">
+                                1200 грн індивідуальне психологічне консультування
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Оплата -->
+                    <div class="flex items-start gap-4">
+                        <div class="w-11 h-11 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center shrink-0 mt-0.5">
+                            <i class="fa-regular fa-credit-card"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-display font-bold text-sm text-brand-dark">Оплата</h4>
+                            <p class="text-sm text-brand-muted mt-1 leading-relaxed">
+                                Повна передоплата після узгодження та підтвердження запису
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Підблок: Як записатися (3 простих кроки) — у стилі 3 карток із центральною синьою -->
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center mb-12">
+                    <h3 class="font-display font-bold text-2xl sm:text-3xl text-brand-dark">
+                        Як записатися (3 простих кроки)
+                    </h3>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-7 items-stretch">
+                    <!-- Крок 1 -->
+                    <div class="bg-white rounded-3xl p-8 border border-slate-100 shadow-blue-glow text-center flex flex-col items-center md:-translate-y-0 transition-all">
+                        <div class="w-14 h-14 rounded-2xl bg-blue-50 text-brand-blue font-display font-bold text-xl flex items-center justify-center mb-5">
+                            1
+                        </div>
+                        <h4 class="font-display font-bold text-lg text-brand-dark mb-2.5">Перший контакт</h4>
+                        <p class="text-sm text-brand-muted leading-relaxed">
+                            Напишіть у WhatsApp або Telegram або зателефонуйте. Прямий контакт без складних форм.
+                        </p>
+                    </div>
+
+                    <!-- Крок 2 (Центральна акцентна синя картка) -->
+                    <div class="bg-white rounded-3xl p-8 border border-slate-100 shadow-blue-glow text-center flex flex-col items-center md:-translate-y-0 transition-all">
+                        <div class="w-14 h-14 rounded-2xl bg-blue-50 text-brand-blue font-display font-bold text-xl flex items-center justify-center mb-5">
+                            2
+                        </div>
+                        <h4 class="font-display font-bold text-lg text-brand-dark mb-2.5">Узгодження часу</h4>
+                        <p class="text-sm text-brand-muted leading-relaxed">
+                            Ми узгодимо зручну для вас дату та час проведення онлайн-зустрічі.
+                        </p>
+                    </div>
+
+                    <!-- Крок 3 -->
+                    <div class="bg-white rounded-3xl p-8 border border-slate-100 shadow-blue-glow text-center flex flex-col items-center md:-translate-y-0 transition-all">
+                        <div class="w-14 h-14 rounded-2xl bg-blue-50 text-brand-blue font-display font-bold text-xl flex items-center justify-center mb-5">
+                            3
+                        </div>
+                        <h4 class="font-display font-bold text-lg text-brand-dark mb-2.5">Оплата та консультація</h4>
+                        <p class="text-sm text-brand-muted leading-relaxed">
+                            Здійснюєте оплату за реквізитами — і зустрічаємося онлайн у призначений час.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Кнопка «Записатися на консультацію» -->
+                <div class="mt-12 text-center">
+                    <a href="#contacts" class="inline-flex items-center justify-center bg-brand-blue hover:bg-brand-blueHover text-white font-semibold text-sm sm:text-base px-9 py-4 rounded-full shadow-blue-glow transition-all active:scale-95">
+                        Записатися на консультацію
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 8. ПОШИРЕНІ ПИТАННЯ / FAQ (#faq) ==================== -->
+    <section id="faq" class="py-20 lg:py-28 bg-brand-softBg/60">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-brand-blue font-semibold text-sm tracking-wide block mb-1.5">FAQ</span>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl text-brand-dark mb-3">
+                    Поширені питання
+                </h2>
+                <p class="text-brand-muted text-sm sm:text-base">
+                    Відповіді на найпопулярніші запитання
+                </p>
+            </div>
+
+            <!-- Акордеон з 5 запитань -->
+            <div class="space-y-4" id="faqAccordion">
+                
+                <!-- Питання 1 -->
+                <div class="faq-item bg-white rounded-2xl border border-slate-100 shadow-card overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" aria-expanded="false" aria-controls="faq-answer-1" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4">
+                        <span class="font-display font-bold text-base sm:text-lg text-brand-dark">
+                            Хто такий медичний психолог?
+                        </span>
+                        <span class="faq-icon w-9 h-9 rounded-full bg-blue-50 text-brand-blue flex items-center justify-center shrink-0 transition-all duration-300">
+                            <i class="fa-solid fa-chevron-down text-xs"></i>
+                        </span>
+                    </button>
+                    <div id="faq-answer-1" class="faq-answer" aria-hidden="true">
+                        <div class="faq-answer-inner">
+                            <div class="px-6 pb-6 text-sm sm:text-base text-brand-muted leading-relaxed border-t border-slate-50 pt-3">
+                                Медичний психолог (лікар-психолог) — це фахівець із вищою медичною освітою за спеціальністю «Медична психологія». На відміну від психолога з гуманітарною освітою, медичний психолог глибоко знає анатомію, фізіологію нервової системи, клінічну психологію та основи психіатрії, тому розуміє тісний взаємозв'язок між соматичним (тілесним) станом і психікою людини. На відміну від лікаря-психіатра, у форматі психологічного консультування робота ведеться немедикаментозними психотерапевтичними методами.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Питання 2 -->
+                <div class="faq-item bg-white rounded-2xl border border-slate-100 shadow-card overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" aria-expanded="false" aria-controls="faq-answer-2" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4">
+                        <span class="font-display font-bold text-base sm:text-lg text-brand-dark">
+                            Що таке інтегративний підхід?
+                        </span>
+                        <span class="faq-icon w-9 h-9 rounded-full bg-blue-50 text-brand-blue flex items-center justify-center shrink-0 transition-all duration-300">
+                            <i class="fa-solid fa-chevron-down text-xs"></i>
+                        </span>
+                    </button>
+                    <div id="faq-answer-2" class="faq-answer" aria-hidden="true">
+                        <div class="faq-answer-inner">
+                            <div class="px-6 pb-6 text-sm sm:text-base text-brand-muted leading-relaxed border-t border-slate-50 pt-3">
+                                Інтегративний підхід — це гнучке поєднання науково обґрунтованих методів і технік із різних напрямів сучасної психотерапії (когнітивно-поведінкової терапії, екзистенційного аналізу, тілесно-орієнтованих та кризових практик). Кожна людина унікальна, тому замість жорсткого шаблону одного методу підбираються ті інструменти, які найбільш точно та дбайливо відповідають саме вашій особистості та поточному життєвому запиту.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Питання 3 -->
+                <div class="faq-item bg-white rounded-2xl border border-slate-100 shadow-card overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" aria-expanded="false" aria-controls="faq-answer-3" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4">
+                        <span class="font-display font-bold text-base sm:text-lg text-brand-dark">
+                            Що таке біопсихосоціальний підхід?
+                        </span>
+                        <span class="faq-icon w-9 h-9 rounded-full bg-blue-50 text-brand-blue flex items-center justify-center shrink-0 transition-all duration-300">
+                            <i class="fa-solid fa-chevron-down text-xs"></i>
+                        </span>
+                    </button>
+                    <div id="faq-answer-3" class="faq-answer" aria-hidden="true">
+                        <div class="faq-answer-inner">
+                            <div class="px-6 pb-6 text-sm sm:text-base text-brand-muted leading-relaxed border-t border-slate-50 pt-3">
+                                Біопсихосоціальна модель розглядає здоров'я та самопочуття людини як єдність трьох нерозривних складових: <strong>біологічної</strong> (стан нервової системи, сон, гормональний баланс, хронічні захворювання), <strong>психологічної</strong> (думки, емоції, переконання, досвід) та <strong>соціальної</strong> (стосунки, робота, рівень підтримки та середовище). Лише враховуючи всі три рівні, можна знайти справжню причину дискомфорту та досягти стійкої внутрішньої рівноваги.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Питання 4 -->
+                <div class="faq-item bg-white rounded-2xl border border-slate-100 shadow-card overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" aria-expanded="false" aria-controls="faq-answer-4" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4">
+                        <span class="font-display font-bold text-base sm:text-lg text-brand-dark">
+                            Якщо я не можу пояснити, чому мені погано?
+                        </span>
+                        <span class="faq-icon w-9 h-9 rounded-full bg-blue-50 text-brand-blue flex items-center justify-center shrink-0 transition-all duration-300">
+                            <i class="fa-solid fa-chevron-down text-xs"></i>
+                        </span>
+                    </button>
+                    <div id="faq-answer-4" class="faq-answer" aria-hidden="true">
+                        <div class="faq-answer-inner">
+                            <div class="px-6 pb-6 text-sm sm:text-base text-brand-muted leading-relaxed border-t border-slate-50 pt-3">
+                                Це абсолютно нормально — більшість людей приходять на першу консультацію саме з відчуттям «мені важко, але я не можу сформулювати причину». Вам не потрібно готувати доповідь чи знати правильні терміни. Моє завдання як спеціаліста — за допомогою м'яких, уважних запитань допомогти вам розплутати клубок переживань і разом побачити, що саме зараз потребує уваги та підтримки.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Питання 5 -->
+                <div class="faq-item bg-white rounded-2xl border border-slate-100 shadow-card overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" aria-expanded="false" aria-controls="faq-answer-5" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4">
+                        <span class="font-display font-bold text-base sm:text-lg text-brand-dark">
+                            Чи надаєте ви медичні послуги?
+                        </span>
+                        <span class="faq-icon w-9 h-9 rounded-full bg-blue-50 text-brand-blue flex items-center justify-center shrink-0 transition-all duration-300">
+                            <i class="fa-solid fa-chevron-down text-xs"></i>
+                        </span>
+                    </button>
+                    <div id="faq-answer-5" class="faq-answer" aria-hidden="true">
+                        <div class="faq-answer-inner">
+                            <div class="px-6 pb-6 text-sm sm:text-base text-brand-muted leading-relaxed border-t border-slate-50 pt-3">
+                                Ні, у межах приватної психологічної практики я надаю виключно послуги психологічного консультування і <strong>не проводжу медичних втручань, не встановлюю клінічних діагнозів і не виписую рецептурних медикаментів</strong>. Водночас моя медична освіта дозволяє вчасно помітити симптоми, за яких варто додатково проконсультуватися з лікарем-психіатром, неврологом чи ендокринологом, і коректно скерувати вас за потреби.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 9. КОНТАКТИ (ФІНАЛЬНИЙ CTA ЗАМІСТЬ ФОРМИ) (#contacts) ==================== -->
+    <section id="contacts" class="py-20 lg:py-28 bg-white relative">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-brand-blue font-semibold text-sm tracking-wide block mb-1.5">Контакти</span>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl text-brand-dark mb-3">
+                    Зв’яжіться зі мною зручним способом
+                </h2>
+                <p class="text-brand-muted text-sm sm:text-base leading-relaxed">
+                    Оберіть месенджер або зателефонуйте для запису на онлайн-консультацію. Без складних анкет — прямий та конфіденційний діалог.
+                </p>
+            </div>
+
+            <!-- 6 інтерактивних карток прямого зв'язку -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                
+                <!-- 1. WhatsApp -->
+                <a href="https://wa.me/+380980742491" target="_blank" rel="noopener noreferrer" 
+                   class="group bg-white rounded-3xl p-6 shadow-blue-glow border border-slate-100 hover:border-emerald-400 hover:shadow-soft hove:-translate-y-1 transition-all flex items-center gap-4">
+                    <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-emerald-600 group-hover:bg-emerald-500 group-hover:text-white flex items-center justify-center text-2xl transition-colors shrink-0">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                    <div class="min-w-0">
+                        <span class="block text-xs font-semibold text-emerald-600 uppercase tracking-wider">Написати в</span>
+                        <h3 class="font-display font-bold text-lg text-brand-dark group-hover:text-emerald-600 transition-colors">WhatsApp</h3>
+                        <p class="text-xs text-brand-muted truncate">Швидкий запис у чаті</p>
+                    </div>
+                </a>
+
+                <!-- 2. Telegram -->
+                <a href="https://t.me/drberezhnyi" target="_blank" rel="noopener noreferrer" 
+                   class="group bg-white rounded-3xl p-6 shadow-blue-glow border border-slate-100 hover:border-sky-400 hover:shadow-soft hove:-translate-y-1 transition-all flex items-center gap-4">
+                    <div class="w-14 h-14 rounded-2xl bg-sky-50 text-sky-500 group-hover:bg-sky-500 group-hover:text-white flex items-center justify-center text-2xl transition-colors shrink-0">
+                        <i class="fa-brands fa-telegram"></i>
+                    </div>
+                    <div class="min-w-0">
+                        <span class="block text-xs font-semibold text-sky-500 uppercase tracking-wider">Написати в</span>
+                        <h3 class="font-display font-bold text-lg text-brand-dark group-hover:text-sky-600 transition-colors">Telegram</h3>
+                        <p class="text-xs text-brand-muted truncate">@berezhnyi_psy</p>
+                    </div>
+                </a>
+
+                <!-- 3. Телефон -->
+                <a href="tel:+380980742491" 
+                   class="group bg-white rounded-3xl p-6 shadow-blue-glow border border-slate-100 hover:border-brand-blue hover:shadow-soft hove:-translate-y-1 transition-all flex items-center gap-4">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-50 text-brand-blue group-hover:bg-brand-blue group-hover:text-white flex items-center justify-center text-xl transition-colors shrink-0">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div class="min-w-0">
+                        <span class="block text-xs font-semibold text-brand-blue uppercase tracking-wider">Зателефонувати</span>
+                        <h3 class="font-display font-bold text-base sm:text-lg text-brand-dark group-hover:text-brand-blue transition-colors">+38 (098) 074-24-91</h3>
+                        <p class="text-xs text-brand-muted truncate">Пн–Пт, 10:00 – 18:00</p>
+                    </div>
+                </a>
+
+                
+
+            </div>
+
+            <!-- Панель швидкого копіювання телефону або Email -->
+            <div class="mt-8 bg-brand-softBg border border-blue-100 rounded-2xl p-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="text-xs sm:text-sm text-brand-dark font-medium text-center sm:text-left">
+                    Зручніше скопіювати контакти в буфер обміну?
+                </div>
+                <div class="flex flex-wrap items-center justify-center gap-2.5">
+                    <button type="button" onclick="copyToClipboard('+380980742491', 'Номер телефону скопійовано!')" 
+                            class="inline-flex items-center gap-2 bg-white hover:bg-brand-blue hover:text-white text-brand-dark text-xs font-semibold px-4 py-2.5 rounded-full border border-slate-200 transition-colors">
+                        <i class="fa-regular fa-copy"></i> Скопіювати телефон
+                    </button>
+                   
+                </div>
+            </div>
+
+            <!-- Спливаюче сповіщення про копіювання -->
+            <div id="copyToast" class="fixed bottom-6 right-6 z-50 hidden items-center gap-2.5 bg-brand-dark text-white text-sm font-medium px-5 py-3.5 rounded-full shadow-2xl">
+                <i class="fa-solid fa-circle-check text-emerald-400"></i>
+                <span id="copyToastText">Скопійовано!</span>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- ==================== 10. ФУТЕР ІЗ ФІРМОВОЮ СИНЬОЮ ХВИЛЕЮ ==================== -->
+    <footer class="relative text-white pt-20 sm:pt-28 mt-4">
+        <!-- SVG фірмова хвиляста верхня межа у стилі першого макета -->
+        <div class="absolute top-0 left-0 w-full overflow-hidden leading-none pointer-events-none">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-14 sm:h-24" preserveAspectRatio="none">
+                <path d="M0 88C180 12 360 0 580 46C820 96 1140 108 1440 62V120H0V88Z" fill="#1142a5"/>
+            </svg>
+        </div>
+
+        <div class="bg-brand-blue pt-4 pb-10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- Верхня частина футера -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10 pb-8 border-b border-white/15 text-center md:text-left">
+                    
+                    <!-- Реквізити ФОП -->
+                    <div class="lg:col-span-5 space-y-3">
+                        <h4 class="footer-heading font-display font-bold uppercase tracking-wider text-white">
+                            Медичний психолог
+                        </h4>
+                        <p class="footer-copy text-blue-100">
+                            ФОП Бережний Олександр Васильович
+                        </p>
+                        <p class="footer-copy text-blue-100">
+                            Приватна психологічна практика, онлайн-консультування.
+                        </p>
+                </div>
+
+                    <!-- Локація та формат -->
+                    <div class="lg:col-span-4 space-y-3">
+                        <h4 class="footer-heading font-display font-bold uppercase tracking-wider text-white">Локація та формат</h4>
+                        <p class="footer-copy text-blue-100 flex items-start justify-center md:justify-start gap-2.5">
+                            <i class="fa-solid fa-location-dot mt-1 text-blue-200"></i>
+                            <span>м. Миргород, Полтавська обл., Україна</span>
+                        </p>
+                        <p class="footer-copy text-blue-100 flex items-start justify-center md:justify-start gap-2.5">
+                            <i class="fa-solid fa-earth-europe mt-1 text-blue-200"></i>
+                            <span>Консультації: Онлайн по всьому світу</span>
+                        </p>
+                    </div>
+
+                    <!-- Соціальні мережі та документи -->
+                    <div class="lg:col-span-3 space-y-4">
+                        <h4 class="footer-heading font-display font-bold uppercase tracking-wider text-white">Соціальні мережі</h4>
+                        <div class="flex flex-wrap items-center justify-center md:justify-start gap-2.5">
+                            <a href="https://instagram.com/berezhnyi.psy" target="_blank" rel="noopener noreferrer" aria-label="Instagram" 
+                               class="footer-small inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/15 hover:bg-white hover:text-brand-blue font-semibold transition-colors">
+                                <i class="fa-brands fa-instagram"></i> Instagram
+                            </a>
+                            <a href="https://facebook.com/berezhnyi.psy" target="_blank" rel="noopener noreferrer" aria-label="Facebook" 
+                               class="footer-small inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/15 hover:bg-white hover:text-brand-blue font-semibold transition-colors">
+                                <i class="fa-brands fa-facebook-f"></i> Facebook
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Важливий дисклеймер з контактами кризових ліній -->
+                <div class="footer-disclaimer my-8 bg-white/10 border border-white/20 rounded-2xl p-5 sm:p-6 text-blue-50">
+                    <div class="flex items-start gap-3">
+                        <i class="fa-solid fa-circle-exclamation text-amber-300 text-lg mt-0.5 shrink-0"></i>
+                        <div class="space-y-2">
+                            <p class="font-semibold text-white">
+                                Зверни увагу
+                            </p>
+                            <p>
+                                Даний сайт та приватні психологічні консультації не є медичною послугою та не замінюють собою екстрену психіатричну або невідкладну медичну допомогу.
+                            </p>
+                            <p>
+                                 Я не проводжу медичних втручань, не встановлюю клінічних діагнозів і не виписую рецептурних медикаментів.
+                            </p>
+                            <p>
+                                Якщо ви або ваші близькі перебувають у кризовому стані, звертайтесь на лінію екстреної допомоги:
+                            </p>
+                            <strong>103</strong> або гарячу лінію <strong>7333</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Нижній рядок: документи та копірайт -->
+                <div class="pt-4 flex flex-col sm:flex-row items-center justify-between gap-4 footer-small text-blue-100">
+                    <div class="flex flex-wrap items-center justify-center sm:justify-start gap-4 sm:gap-6">
+                        <button type="button" onclick="openDocModal('privacy')" class="hover:text-white underline decoration-white/40">
+                            Політика конфіденційності
+                        </button>
+                        <button type="button" onclick="openDocModal('offer')" class="hover:text-white underline decoration-white/40">
+                            Публічна оферта
+                        </button>
+                    </div>
+                    <p class="text-center sm:text-right">© 2026 ФОП Бережний Олександр Васильович. Всі права захищено.</p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== МОДАЛЬНЕ ВІКНО ПЕРЕГЛЯДУ ДИПЛОМА ==================== -->
+    <div id="diplomaModal" role="dialog" aria-modal="true" aria-labelledby="diplomaModalTitle" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-brand-dark/70 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl max-w-4xl w-full p-4 sm:p-6 shadow-2xl relative animate-fade-up max-h-[90vh] overflow-y-auto">
+            <button type="button" onclick="closeDiplomaModal()" aria-label="Закрити" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-brand-dark flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h3 id="diplomaModalTitle" class="sr-only">
+                Диплом про вищу медичну освіту
+            </h3>
+            <img src="img/diploma.jpg"
+                 alt="Диплом медичного психолога Олександра Бережного"
+                 class="block w-full h-auto rounded-2xl">
+        </div>
+    </div>
+
+    <!-- ==================== МОДАЛЬНЕ ВІКНО ПРАВОВИХ ДОКУМЕНТІВ (ПОЛІТИКА / ОФЕРТА) ==================== -->
+    <div id="docModal" role="dialog" aria-modal="true" aria-labelledby="docModalTitle" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-brand-dark/70 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl relative animate-fade-up max-h-[85vh] flex flex-col">
+            <button type="button" onclick="closeDocModal()" aria-label="Закрити" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-brand-dark flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <h3 id="docModalTitle" class="font-display font-extrabold text-xl sm:text-2xl text-brand-dark mb-4 pr-8">
+                Політика конфіденційності
+            </h3>
+
+            <div id="docModalContent" class="text-sm text-brand-muted leading-relaxed space-y-3 overflow-y-auto pr-2">
+                <!-- Контент підставляється через JS -->
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-slate-100 flex justify-end">
+                <button type="button" onclick="closeDocModal()" class="bg-brand-blue hover:bg-brand-blueHover text-white font-semibold text-sm px-6 py-2.5 rounded-full">
+                    Закрити
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT ЛОГІКА ==================== -->
+    <script>
+        // Мобільне бургер-меню
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const isOpen = !mobileMenu.classList.contains('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+            mobileMenuBtn.setAttribute('aria-label', isOpen ? 'Закрити меню' : 'Відкрити меню');
+        });
+
+        function closeMobileMenu() {
+            mobileMenu.classList.add('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+            mobileMenuBtn.setAttribute('aria-label', 'Відкрити меню');
+        }
+
+        // Акордеон поширених питань (FAQ)
+        function toggleFaq(button) {
+            const currentItem = button.closest('.faq-item');
+            const isActive = currentItem.classList.contains('active');
+
+            // Закриваємо інші відкриті пункти для охайності
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('active');
+                const buttonInItem = item.querySelector('button');
+                if (buttonInItem) {
+                    buttonInItem.setAttribute('aria-expanded', 'false');
+                    const answer = document.getElementById(buttonInItem.getAttribute('aria-controls'));
+                    if (answer) answer.setAttribute('aria-hidden', 'true');
+                }
+            });
+
+            if (!isActive) {
+                currentItem.classList.add('active');
+                button.setAttribute('aria-expanded', 'true');
+                const answer = document.getElementById(button.getAttribute('aria-controls'));
+                if (answer) answer.setAttribute('aria-hidden', 'false');
+            }
+        }
+
+        // Копіювання контактів у буфер обміну з використанням document.execCommand('copy')
+        function copyToClipboard(text, message) {
+            const tempInput = document.createElement('textarea');
+            tempInput.value = text;
+            tempInput.style.position = 'fixed';
+            tempInput.style.opacity = '0';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showCopyToast(message);
+            } catch (err) {
+                showCopyToast('Контакт: ' + text);
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        let toastTimeout;
+        function showCopyToast(message) {
+            const toast = document.getElementById('copyToast');
+            const toastText = document.getElementById('copyToastText');
+            toastText.textContent = message;
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 3200);
+        }
+
+        // Модальне вікно диплома
+        const diplomaModal = document.getElementById('diplomaModal');
+        let modalTrigger = null;
+
+        function openDiplomaModal() {
+            modalTrigger = document.activeElement;
+            diplomaModal.classList.remove('hidden');
+            diplomaModal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+            diplomaModal.querySelector('button').focus();
+        }
+        function closeDiplomaModal() {
+            diplomaModal.classList.add('hidden');
+            diplomaModal.classList.remove('flex');
+            document.body.style.overflow = '';
+            if (modalTrigger) modalTrigger.focus();
+        }
+
+        // Модальне вікно Політики конфіденційності та Публічної оферти
+        const docModal = document.getElementById('docModal');
+        const docModalTitle = document.getElementById('docModalTitle');
+        const docModalContent = document.getElementById('docModalContent');
+
+        const legalDocs = {
+            privacy: {
+                title: 'Політика конфіденційності',
+                html: `
+                    <p><strong>1. Загальні положення.</strong> ФОП Бережний Олександр Васильович поважає право кожного клієнта на приватність та гарантує суворе дотримання професійної таємниці під час надання послуг психологічного консультування.</p>
+                    <p><strong>2. Конфіденційність звернень.</strong> Будь-яка інформація, повідомлена клієнтом під час листування у месенджерах (WhatsApp, Telegram) або під час онлайн-консультації, є суворо конфіденційною та не передається третім особам, за винятком випадків, прямо передбачених законодавством України (зокрема, безпосередня загроза життю).</p>
+                    <p><strong>3. Запис та обробка даних.</strong> Сайт не збирає надлишкових персональних даних через приховані форми. Контактні дані (номер телефону, нікнейм у месенджері, ім'я) використовуються виключно для узгодження часу та проведення консультації.</p>
+                `
+            },
+            offer: {
+                title: 'Публічна оферта про надання послуг психологічного консультування',
+                html: `
+                    <p><strong>1. Предмет договору.</strong> Виконавець (ФОП Бережний Олександр Васильович) зобов'язується надати Замовнику індивідуальну онлайн-консультацію з психологічного консультування, а Замовник зобов'язується оплатити послугу на умовах цієї оферти.</p>
+                    <p><strong>2. Порядок надання та вартість.</strong> Тривалість однієї індивідуальної онлайн-сесії становить 45–50 хвилин. Вартість консультації становить 1200 грн. Оплата здійснюється шляхом 100% передоплати після узгодження дати та часу зустрічі.</p>
+                    <p><strong>3. Перенесення або скасування.</strong> Замовник має право перенести або скасувати консультацію з поверненням передоплати, попередивши Виконавця не пізніше ніж за 24 години до призначеного часу.</p>
+                    <p><strong>4. Особливі умови.</strong> Послуги мають виключно консультативно-психологічний характер і не є медичною чи психіатричною допомогою.</p>
+                `
+            }
+        };
+
+        function openDocModal(type) {
+            const doc = legalDocs[type];
+            if (!doc) return;
+            modalTrigger = document.activeElement;
+            docModalTitle.textContent = doc.title;
+            docModalContent.innerHTML = doc.html;
+            docModal.classList.remove('hidden');
+            docModal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+            docModal.querySelector('button').focus();
+        }
+
+        function closeDocModal() {
+            docModal.classList.add('hidden');
+            docModal.classList.remove('flex');
+            document.body.style.overflow = '';
+            if (modalTrigger) modalTrigger.focus();
+        }
+
+        // Закриття модальних вікон при кліку поза вікном або натисканні Escape
+        diplomaModal.addEventListener('click', (e) => {
+            if (e.target === diplomaModal) closeDiplomaModal();
+        });
+        docModal.addEventListener('click', (e) => {
+            if (e.target === docModal) closeDocModal();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeDiplomaModal();
+                closeDocModal();
+            }
+            if (e.key === 'Tab') {
+                const openModal = !diplomaModal.classList.contains('hidden') ? diplomaModal : (!docModal.classList.contains('hidden') ? docModal : null);
+                if (!openModal) return;
+                const focusable = [...openModal.querySelectorAll('button, a[href], [tabindex]:not([tabindex="-1"])')]
+                    .filter(element => !element.disabled && element.offsetParent !== null);
+                if (!focusable.length) return;
+                const first = focusable[0];
+                const last = focusable[focusable.length - 1];
+                if (e.shiftKey && document.activeElement === first) {
+                    e.preventDefault();
+                    last.focus();
+                } else if (!e.shiftKey && document.activeElement === last) {
+                    e.preventDefault();
+                    first.focus();
+                }
+            }
+        });
+    </script>
+</body>
+</html>
